@@ -1,0 +1,6 @@
+Your session has expired. Please log in again.
+The file you uploaded exceeds the maximum size of 25 MB.
+Unable to connect to the server. Please check your internet connection and try again.
+You do not have permission to access this resource. Contact your administrator.
+The payment could not be processed. Please verify your card details and try again.
+An unexpected error occurred. Our team has been notified and is working on a fix.
